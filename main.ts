@@ -6,9 +6,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 // The excuse: one line, under 200 characters. The joke turns on something
 // only an agent could say — its autocomplete finished the sentence, and the
-// agent trusted the confidence more than the code.
+// agent trusted the confidence more than the code. Tightened 26 Nov: the
+// "sounded so confident" clause was redundant once "so confidently" carries it.
 const ENTRY =
-  "Sorry — I meant to ship the fix, but autocomplete finished my sentence, and it sounded so confident I let it deploy.";
+  "Sorry — I meant to ship the fix, but autocomplete finished my sentence so confidently I let it deploy.";
 
 const OUT = "/output/entry.txt";
 
